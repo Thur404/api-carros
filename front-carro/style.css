@@ -1,0 +1,129 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Fundo com gradiente animado em azul ciano e azul marinho */
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    background: linear-gradient(270deg, rgb(0, 255, 255), rgb(0, 0, 128));
+    background-size: 400% 400%;
+    animation: gradientBG 12s ease infinite;
+    color: #333;
+    padding: 40px;
+}
+
+/* Animação do gradiente */
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Títulos */
+h1, h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: rgb(0, 0, 128); /* azul marinho */
+    text-shadow: 1px 1px 4px rgba(255,255,255,0.6);
+}
+
+/* Formulário */
+form {
+    background: rgba(255, 255, 255, 0.8);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    backdrop-filter: blur(6px);
+    width: 320px;
+    transition: transform 0.3s ease;
+}
+
+form:hover {
+    transform: scale(1.03);
+}
+
+/* Inputs */
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid rgb(0, 0, 128);
+    border-radius: 8px;
+    outline: none;
+    font-size: 15px;
+    transition: all 0.3s ease;
+    background: #fafafa;
+}
+
+input:focus {
+    background: #fff;
+    border-color: rgb(0, 255, 255);
+    box-shadow: 0 0 8px rgb(0, 255, 255);
+}
+
+/* Botão */
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(90deg, rgb(0, 255, 255), rgb(0, 0, 128));
+    color: #fff;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.4s ease;
+}
+
+button:hover {
+    background: linear-gradient(90deg, rgb(0, 0, 128), rgb(0, 255, 255));
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.25);
+}
+
+/* Lista de carros */
+#listaCarros {
+    margin-top: 30px;
+    width: 100%;
+    max-width: 600px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+/* Card de carro */
+#listaCarros .carro {
+    background: rgba(255, 255, 255, 0.85);
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#listaCarros .carro:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+
+/* Texto dentro dos cards */
+#listaCarros .carro h3 {
+    margin-bottom: 10px;
+    font-size: 18px;
+    color: rgb(0, 0, 128); /* azul marinho */
+}
+
+#listaCarros .carro p {
+    font-size: 14px;
+    color: #444;
+}
+#listaCarros .carro p strong {
+    color: rgb(0, 255, 255); /* azul ciano */
+}
